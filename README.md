@@ -1,5 +1,7 @@
 # Pharma License-In Due Diligence Agent
 
+**New experimental model portability:** [connect Claude, Gemini or compatible hosted/local models](experimental/dynamic-dd/MODEL_PORTABILITY.md). Existing Codex workflow is preserved. Offline tests only; live endpoints are unvalidated.
+
 An open, modular operating model for pharma license-in scouting and due diligence.
 
 The repository supports two independent operational modes:
