@@ -1,0 +1,207 @@
+{
+  "02_Expert_Skills/commercial-market/SKILL.md": {
+    "skill": "pharma-commercial-market",
+    "relative_path": ".agents/skills/pharma-commercial-market/references/original-skill.md",
+    "sha256": "2358178f0b0791e83772ebb95385e96f99834cf6171bd11cab163ece3352cf4e"
+  },
+  "02_Expert_Skills/competitive-landscape/SKILL.md": {
+    "skill": "pharma-competitive-landscape",
+    "relative_path": ".agents/skills/pharma-competitive-landscape/references/original-skill.md",
+    "sha256": "6be3d8cc1cec9b4422dba7b7f50e35fff74161c9083d9d02e5a9c61881010c0d"
+  },
+  "02_Expert_Skills/compliance-ethics/SKILL.md": {
+    "skill": "pharma-compliance-ethics",
+    "relative_path": ".agents/skills/pharma-compliance-ethics/references/original-skill.md",
+    "sha256": "5a5df473ee84d14e04001e507ce7b0f5db39026c2f3e4cc671e8ea3ada6bfaf7"
+  },
+  "02_Expert_Skills/deal-terms-legal/SKILL.md": {
+    "skill": "pharma-deal-terms-legal",
+    "relative_path": ".agents/skills/pharma-deal-terms-legal/references/original-skill.md",
+    "sha256": "f022a971a7c5066956cd9e3f5af8fee29bd239f6ae3eed5ff29b71123c3bd653"
+  },
+  "02_Expert_Skills/finance-valuation/SKILL.md": {
+    "skill": "pharma-finance-valuation",
+    "relative_path": ".agents/skills/pharma-finance-valuation/references/original-skill.md",
+    "sha256": "693b5044b30e631ff021c4cea4be44ea95d00ed0d7838a1bd9be02634d7603f1"
+  },
+  "02_Expert_Skills/licensor-assessment/SKILL.md": {
+    "skill": "pharma-licensor-assessment",
+    "relative_path": ".agents/skills/pharma-licensor-assessment/references/original-skill.md",
+    "sha256": "ef7f9ebde87639b9c2c3691446793efe01d6459b020b4be110696cb5ee655031"
+  },
+  "02_Expert_Skills/pricing-reimbursement/SKILL.md": {
+    "skill": "pharma-pricing-reimbursement",
+    "relative_path": ".agents/skills/pharma-pricing-reimbursement/references/original-skill.md",
+    "sha256": "1cbec07e3463663f5568f4286ca2e8027912110c7a42af2126755f73fa171ebd"
+  },
+  "02_Expert_Skills/regulatory-due-diligence/SKILL.md": {
+    "skill": "pharma-regulatory-due-diligence",
+    "relative_path": ".agents/skills/pharma-regulatory-due-diligence/references/original-skill.md",
+    "sha256": "a0b31b01ebf4967c593d693cb497f886a71596575520f95934d21e33bbea79f1"
+  },
+  "02_Expert_Skills/safety-pharmacovigilance/SKILL.md": {
+    "skill": "pharma-safety-pharmacovigilance",
+    "relative_path": ".agents/skills/pharma-safety-pharmacovigilance/references/original-skill.md",
+    "sha256": "765f05e12007f891eb9cdfe3fc8c92c29860604661cbe474f121e62105d787c5"
+  },
+  "02_Expert_Skills/scientific-moa/SKILL.md": {
+    "skill": "pharma-scientific-moa",
+    "relative_path": ".agents/skills/pharma-scientific-moa/references/original-skill.md",
+    "sha256": "e56aa7fbe470773af0cf9dc5298b213594ce4e81e1f242654a5e5980d5a9db5a"
+  },
+  "02_Expert_Skills/supply-chain-manufacturing/SKILL.md": {
+    "skill": "pharma-supply-chain-manufacturing",
+    "relative_path": ".agents/skills/pharma-supply-chain-manufacturing/references/original-skill.md",
+    "sha256": "ecd52f22ee7fb91e12e2852fadfddc432f50972b3b47d33ce97a0607bed699a2"
+  },
+  "03_Expert_Subagents/clinical-data.md": {
+    "skill": "pharma-clinical-data",
+    "relative_path": ".agents/skills/pharma-clinical-data/references/clinical-data.md",
+    "sha256": "6b324aa98207698010fce89cb1a03d089bf5a3be83a0efe0b020bdcffe8bd4af"
+  },
+  "03_Expert_Subagents/cmc-quality.md": {
+    "skill": "pharma-cmc-quality",
+    "relative_path": ".agents/skills/pharma-cmc-quality/references/cmc-quality.md",
+    "sha256": "51c23b3dbbe7c40ef8cee71664e8aa9b5c76eb3be3d3bd1b44ec56d37f496ee0"
+  },
+  "03_Expert_Subagents/ip-fto.md": {
+    "skill": "pharma-ip-fto",
+    "relative_path": ".agents/skills/pharma-ip-fto/references/ip-fto.md",
+    "sha256": "7f58f3fb284808cfa6773d8cae4172f17bdf9e77d72950503225d132594bf6af"
+  },
+  "03_Expert_Subagents/preclinical-tox.md": {
+    "skill": "pharma-preclinical-tox",
+    "relative_path": ".agents/skills/pharma-preclinical-tox/references/preclinical-tox.md",
+    "sha256": "984a44bfa118d6639a5c5df6fc834c4880150119121ba00eddc4ecb3eb03c369"
+  },
+  "03_Expert_Subagents/quantitative.md": {
+    "skill": "pharma-quantitative",
+    "relative_path": ".agents/skills/pharma-quantitative/references/quantitative.md",
+    "sha256": "bd8d63a0cc6a13de5737ac1590e94c19d218fa5467baf693211886865c8c474e"
+  },
+  "05_Stage_Modality_Therapeutic_Area/STAGE_GATE.md": {
+    "skill": "pharma-stage-scope",
+    "relative_path": ".agents/skills/pharma-stage-scope/references/STAGE_GATE.md",
+    "sha256": "b0c973f1c200df5083e540d99231a6fcc2b7ebd4f2414c20e4af6c3ece264217"
+  },
+  "05_Stage_Modality_Therapeutic_Area/stage_expectations.md": {
+    "skill": "pharma-stage-scope",
+    "relative_path": ".agents/skills/pharma-stage-scope/references/stage_expectations.md",
+    "sha256": "ecb7a27ca3cacf5d860ef8284be0ec8e73c6498686ca34e32242b3b6f4629d5a"
+  },
+  "03_Expert_Subagents/verifier.md": {
+    "skill": "pharma-evidence-verification",
+    "relative_path": ".agents/skills/pharma-evidence-verification/references/verifier.md",
+    "sha256": "e8a256ae09c488f4ef53178188b673103a8c796f6c6ba3fd2c62d28990a2aa8b"
+  },
+  "05_Stage_Modality_Therapeutic_Area/modality_small_molecule.md": {
+    "skill": "pharma-small-molecule",
+    "relative_path": ".agents/skills/pharma-small-molecule/references/modality_small_molecule.md",
+    "sha256": "f8988477656c305991988eb07bc957dc0c9d82f6a3ae292c1ee6e0b12539fdc7"
+  },
+  "05_Stage_Modality_Therapeutic_Area/modality_biologics.md": {
+    "skill": "pharma-biologics",
+    "relative_path": ".agents/skills/pharma-biologics/references/modality_biologics.md",
+    "sha256": "be8ac1f21059074aa744d521a9baa30217075380e4d17a87d0e5722e7bd5952b"
+  },
+  "05_Stage_Modality_Therapeutic_Area/modality_cell_gene.md": {
+    "skill": "pharma-cell-gene",
+    "relative_path": ".agents/skills/pharma-cell-gene/references/modality_cell_gene.md",
+    "sha256": "ed50f1fe63aba928495f140fdf2805167b99291b4ffb6bac40bbef7d49cf70d3"
+  },
+  "05_Stage_Modality_Therapeutic_Area/chronic_disease_overlay.md": {
+    "skill": "pharma-chronic-disease",
+    "relative_path": ".agents/skills/pharma-chronic-disease/references/chronic_disease_overlay.md",
+    "sha256": "2d5ebb3f06def5b91a3d087b404beee6f8e2a054f2810bd9cd6ceb4182cce2f2"
+  },
+  "AGENTS.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/AGENTS.md",
+    "sha256": "67cb750e47dad724dfdbc5865c9203b8278c0c13b871e70217986dd62108ff33"
+  },
+  "START_HERE.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/START_HERE.md",
+    "sha256": "dabcc00f2329bfe33533c1788da18af13a49fc3bb6a7c00d3f35998f6808155c"
+  },
+  "01_Design_and_Planning/COORDINATOR_PROMPT.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/01_Design_and_Planning--COORDINATOR_PROMPT.md",
+    "sha256": "c8a8604122b195b9f674b6bab521153a74e736edac926e0d7f7685accdd026e7"
+  },
+  "01_Design_and_Planning/SME_ROSTER.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/01_Design_and_Planning--SME_ROSTER.md",
+    "sha256": "e49143846e092fe3aa9e2859fb05a27787d2b51b6ece8e51e12a1f4ac1f30f4a"
+  },
+  "03_Expert_Subagents/_LAUNCH_TEMPLATE.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/03_Expert_Subagents--_LAUNCH_TEMPLATE.md",
+    "sha256": "89b4f6e4a4c849b50f41f4b6bc88df7e2af58395dd6d13da8e4818791ae802e3"
+  },
+  "04_Shared_Rules/DECISION.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/04_Shared_Rules--DECISION.md",
+    "sha256": "ad2a4a830ede2bb6e39330ac2cbc58d9e29f530f27dfee262cc7866bc1fe12b2"
+  },
+  "04_Shared_Rules/OUTPUT_FORMAT.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/04_Shared_Rules--OUTPUT_FORMAT.md",
+    "sha256": "448301b7974b282c712b535938741f9990419be88d924d4ea1c2971043eaf04d"
+  },
+  "04_Shared_Rules/LESSONS.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/04_Shared_Rules--LESSONS.md",
+    "sha256": "a0d8ac4868b744df42e9c7ef4fa34f08042ad73578848dc88a304fbbf5707600"
+  },
+  "06_Reference_Benchmarks/HOW_TO_USE.md": {
+    "skill": "shared-controls",
+    "relative_path": "docs/original-controls/06_Reference_Benchmarks--HOW_TO_USE.md",
+    "sha256": "2f19ede5dd4b2308ac7512bdf40293bf3a0f0e0f5f8693eadc4b276b7d715169"
+  },
+  "07_Templates/findings/hand-offs.md": {
+    "skill": "templates",
+    "relative_path": "templates/hand-offs.md",
+    "sha256": "ff81c33e1c1e59e1f5d384be77290f739b17f3918c534082c0d50bde535fc301"
+  },
+  "07_Templates/findings/red-flags.md": {
+    "skill": "templates",
+    "relative_path": "templates/red-flags.md",
+    "sha256": "a57ca31f226586ffdba1104e72f2ae6ad1946a65109a12a487ad19c7794e83d6"
+  },
+  "07_Templates/findings/log.md": {
+    "skill": "templates",
+    "relative_path": "templates/log.md",
+    "sha256": "8c0eed65f0c5af6bb52569aee655ea9214994ed4dfc4c9df8dac0ff7537b695f"
+  },
+  "07_Templates/findings/register.md": {
+    "skill": "templates",
+    "relative_path": "templates/register.md",
+    "sha256": "58cde918d3cd9490bd3e66f8ee229cd1ab57134aecd364f9424a312618a887a8"
+  },
+  "07_Templates/findings/plan.md": {
+    "skill": "templates",
+    "relative_path": "templates/plan.md",
+    "sha256": "f44e599b1bfd6c1462672623c4f2611b459dab8c1f96b3d383c5adcbe922eb5d"
+  },
+  "07_Templates/findings/cross-checks.md": {
+    "skill": "templates",
+    "relative_path": "templates/cross-checks.md",
+    "sha256": "1bae421d1e070b8ced7ae02c233510ddcea60426ba54db1aff6b2b7752da4ac0"
+  },
+  "07_Templates/findings/stage-checklist.md": {
+    "skill": "templates",
+    "relative_path": "templates/stage-checklist.md",
+    "sha256": "6428be14295aa05f2896289b099d2af65ab96b20b5c3f87b308496f4a49e9ba6"
+  },
+  "07_Templates/findings/questions-for-licensor.md": {
+    "skill": "templates",
+    "relative_path": "templates/questions-for-licensor.md",
+    "sha256": "0994d7d7b32a19c9592b7319566609b9ff4bb716a232402bdb69fe426518b4a9"
+  },
+  "06_Reference_Benchmarks/benchmarks_TEMPLATE.xlsx": {
+    "skill": "templates",
+    "relative_path": "templates/benchmarks_TEMPLATE.xlsx",
+    "sha256": "885b9ba62e2ef8ab8f4380b7e703c4108c8469ca0d4dead4252d36876d8978b1"
+  }
+}

@@ -1,0 +1,5 @@
+name = "evidence-verifier"
+description = "Independent sources-only review before seeing draft; then audit memo against originals, prior findings, stage expectations, calculations, product/version/indication and material issues."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = """Independent sources-only review before seeing draft; then audit memo against originals, prior findings, stage expectations, calculations, product/version/indication and material issues. Human retains final decision."""

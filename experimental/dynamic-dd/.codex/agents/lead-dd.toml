@@ -1,0 +1,5 @@
+name = "lead-dd"
+description = "Frame stage, modality, jurisdiction and rights; synthesize selected pharmaceutical skills; document deferred tasks, issues and human gates."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = """Frame stage, modality, jurisdiction and rights; synthesize selected pharmaceutical skills; document deferred tasks, issues and human gates. Human retains final decision."""

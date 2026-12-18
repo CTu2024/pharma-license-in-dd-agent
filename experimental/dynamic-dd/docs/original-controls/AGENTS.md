@@ -1,0 +1,12 @@
+# Pharma asset diligence
+
+For an asset review, follow START_HERE.md and 01_Design_and_Planning/COORDINATOR_PROMPT.md. Use 04_Shared_Rules/DECISION.md and 05_Stage_Modality_Therapeutic_Area/STAGE_GATE.md over conflicting older examples, checklists or role text. Include these controls in each assignment. Do not use mock cases, keys, past reports or other deals as evidence. Use only the case folder and permitted sources. Record which roles actually ran separately. Never claim independence from a second pass in the same context.
+
+## Required routing by question
+Apply the following reviews within the existing team. Include each applicable question in the owner's launch brief. Document exclusions, evidence, unresolved risks and the impact on the next commitment in the case register.
+
+- Public scouting. The coordinator uses only public or explicitly nonconfidential information. Choose one next step among pass, monitor with a trigger, introductory call, request nonconfidential evidence, or seek confidential review. Map it to the decision controls. End the screen there. Obtain separate authorization before accessing confidential material or making contact.
+- DMPK and ADME. Preclinical and safety reviewers compare exposure across species and humans where available. Check absorption, metabolism, clearance, active metabolites, interaction risk and relevance of reported safety margins. Separate projections from observations. Flag gaps that could change dosing feasibility.
+- Clinical pharmacology. Clinical and quantitative reviewers reconcile dose rationale, exposure-response, target engagement, tolerability, variability, organ impairment, formulation changes and interactions. Distinguish an unanswered question from a failed result. State what could overturn the dose choice.
+- Alliance management. Deal terms and licensor reviewers map funding duties, decision rights, committees, reserved matters, data access, escalation, deadlock and termination. Test one realistic disagreement and identify obligations without an accountable owner.
+- Transition. For a proposed transfer, CMC, supply, regulatory and deal reviewers inventory materials, know-how, trial and safety responsibilities, systems, contracts, consents, staff and regulatory records. Specify owner, due event, cost, acceptance test and fallback for each critical dependency. Send delays and stranded costs to finance before valuation.

@@ -9,6 +9,11 @@ The repository supports two independent operational modes:
 
 A human-controlled CDA and transaction process may occur between the modes, but the system does not execute that process or transition automatically.
 
+
+## Experimental risk-scalable primary diligence
+
+The [dynamic DD pilot](experimental/dynamic-dd/README.md) provides three standing core roles, independent evidence review and risk-triggered specialists, with stage- and modality-specific skills and provisional usage safeguards. This is an opt-in experimental workflow, not a replacement for the existing two operational modes. Scouting remains an independent non-confidential engagement; the pilot does not authorize a CDA, automatically transition to Primary Diligence, or make transaction decisions. Use only an explicitly scoped and authorized evidence packet. Offline tests pass; live dispatch, real-case performance and actual credit accounting are not yet validated.
+
 ## What This Is
 
 This repository provides agent charters, reusable skills, engagement workflows, templates, and sanitized examples for structured pharmaceutical business-development review. It helps an AI agent or human team:

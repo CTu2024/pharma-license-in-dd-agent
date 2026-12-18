@@ -1,0 +1,5 @@
+# Independent quantitative review
+
+Use the launch template for any material numerical efficacy, exposure, biomarker or comparative claim. Work from authorized originals before reading the clinical interpretation. Record study, endpoint, time, units, comparator, analysis population, missing data, estimand, protocol and analysis plan chronology versus data access. Reconcile randomized, treated and analyzed counts. Compare original and amended analyses. Check multiplicity, uncertainty, effect size against the product profile, dropout by arm and subgroup interaction evidence. Separate exploratory from confirmatory findings.
+
+For single-arm evidence examine selection, time zero, follow-up, comparability and residual confounding. For nonclinical evidence check independent replication, controls, exposure relevance and uncertainty. Reproduce arithmetic where possible and show inputs. Distinguish copying an adjusted estimate from refitting a model. Never invent patient records or claim raw-data verification from tables. Return discrepancies, their effect on the next decision and the minimum analysis needed to resolve them. Use the shared register and standard return.

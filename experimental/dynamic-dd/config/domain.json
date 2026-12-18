@@ -1,0 +1,37 @@
+{
+  "domain": "Pharmaceutical asset DD (separate pilot)",
+  "core_skills": [
+    "pharma-stage-scope",
+    "pharma-evidence-register",
+    "pharma-integration"
+  ],
+  "review_skills": {
+    "evidence-verifier": "pharma-evidence-verification",
+    "red-team": "pharma-thesis-challenge"
+  },
+  "specialist_skills": [
+    "pharma-biologics",
+    "pharma-cell-gene",
+    "pharma-chronic-disease",
+    "pharma-clinical-data",
+    "pharma-cmc-quality",
+    "pharma-commercial-market",
+    "pharma-competitive-landscape",
+    "pharma-compliance-ethics",
+    "pharma-deal-terms-legal",
+    "pharma-finance-valuation",
+    "pharma-ip-fto",
+    "pharma-licensor-assessment",
+    "pharma-preclinical-tox",
+    "pharma-pricing-reimbursement",
+    "pharma-quantitative",
+    "pharma-regulatory-due-diligence",
+    "pharma-safety-pharmacovigilance",
+    "pharma-scientific-moa",
+    "pharma-small-molecule",
+    "pharma-supply-chain-manufacturing"
+  ],
+  "full_core_references": [
+    "pharma-stage-scope"
+  ]
+}
